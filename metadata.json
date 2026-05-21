@@ -1,0 +1,6 @@
+{
+  "name": "Elewa Bill Yako KE",
+  "description": "An AI-powered civic tech SaaS that simplifies complex Kenyan Finance Bills, legal acts, and taxation documents into clear, real-world impact analysis for citizens.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
